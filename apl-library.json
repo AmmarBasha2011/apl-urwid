@@ -1,0 +1,20 @@
+{
+  "name": "urwid",
+  "package": "urwid",
+  "version": "1.0.0",
+  "title": "مكتبة urwid — واجهات طرفية تفاعلية TUI للغة APL",
+  "description": "واجهات طرفية تفاعلية TUI. كلمات عربية للغة APL تلف حزمة urwid.",
+  "entry": "urwid_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "urwid"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "urwid"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-urwid"
+}
